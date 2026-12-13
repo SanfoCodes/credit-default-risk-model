@@ -1,0 +1,16 @@
+feature,mean_abs_shap,meaning
+PAY_1,0.36409956,Repayment status last month
+max_delay_6m,0.2812662,Worst payment delay in the last six months
+LIMIT_BAL,0.2005327,Credit limit
+months_no_payment,0.15765968,Number of months with no payment at all
+months_late_6m,0.1264673,Number of months paid late in the last six
+utilization_max_6m,0.10304753,Highest share of the credit limit in use over six months
+utilization_avg_6m,0.09370177,Average share of the credit limit in use over six months
+bill_growth,0.07887218,"Growth in the balance over six months, relative to the limit"
+pay_ratio_avg,0.0694625,Average share of each statement that was paid
+utilization_last,0.06579747,Share of the credit limit in use last month
+inactive_months,0.03577334,Number of months with no card use
+PAY_3,0.029593624,Repayment status three months ago
+pay_ratio_last,0.015864374,Share of the previous statement that was paid last month
+delay_trend,0.013325235,Payment delay getting worse recently
+PAY_2,0.012884711,Repayment status two months ago

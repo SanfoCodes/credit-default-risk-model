@@ -1,0 +1,4 @@
+case,predicted_pd,score,actually_defaulted,main_reasons
+High risk,0.876,431,1,Repayment status last month (PAY_1 = 2.00); Worst payment delay in the last six months (max_delay_6m = 4.00); Number of months with no payment at all (months_no_payment = 5.00)
+Medium risk,0.27,516,0,Worst payment delay in the last six months (max_delay_6m = 2.00); Credit limit (LIMIT_BAL = 10000.00)
+Low risk,0.043,577,0,No feature raised the risk materially

@@ -1,0 +1,73 @@
+{
+  "rows": {
+    "train": 14400,
+    "validation": 4800,
+    "test": 4800
+  },
+  "default_rate": 0.2211,
+  "xgboost_trees_used": 315,
+  "test": {
+    "logistic_regression": {
+      "roc_auc": 0.7595,
+      "gini": 0.519,
+      "ks": 0.4073,
+      "pr_auc": 0.5199,
+      "brier": 0.1389
+    },
+    "xgboost_raw": {
+      "roc_auc": 0.7775,
+      "gini": 0.555,
+      "ks": 0.4312,
+      "pr_auc": 0.5575,
+      "brier": 0.133
+    },
+    "xgboost_calibrated": {
+      "roc_auc": 0.7775,
+      "gini": 0.555,
+      "ks": 0.4312,
+      "pr_auc": 0.5575,
+      "brier": 0.133
+    }
+  },
+  "train_xgboost_calibrated": {
+    "roc_auc": 0.8041,
+    "gini": 0.6082,
+    "ks": 0.462,
+    "pr_auc": 0.5897,
+    "brier": 0.1294
+  },
+  "top_decile_default_rate": 0.725,
+  "share_of_defaults_in_top_2_deciles": 0.5221,
+  "threshold": {
+    "value": 0.17,
+    "confusion_matrix_test": {
+      "true_positive": 766,
+      "false_negative": 295,
+      "false_positive": 1271,
+      "true_negative": 2468
+    },
+    "share_flagged": 0.4244,
+    "defaulters_caught": 0.722,
+    "precision": 0.376,
+    "cost_per_customer": 0.5721,
+    "cost_per_customer_flag_nobody": 1.1052
+  },
+  "psi_score_train_vs_test": 0.0019,
+  "psi_by_feature_train_vs_test": {
+    "LIMIT_BAL": 0.0022,
+    "PAY_1": 0.0007,
+    "PAY_2": 0.0004,
+    "PAY_3": 0.0001,
+    "max_delay_6m": 0.0003,
+    "months_late_6m": 0.0002,
+    "delay_trend": 0.0008,
+    "utilization_last": 0.0021,
+    "utilization_avg_6m": 0.0049,
+    "utilization_max_6m": 0.0029,
+    "bill_growth": 0.0029,
+    "pay_ratio_last": 0.0028,
+    "pay_ratio_avg": 0.0006,
+    "months_no_payment": 0.0008,
+    "inactive_months": 0.0002
+  }
+}
