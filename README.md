@@ -263,15 +263,10 @@ credit-default-risk-model/
 │   └── plots.py           the charts
 ├── tests/test_project.py  checks on features, metrics and score scaling
 ├── data/                  raw file, source and column guide
-├── reports/               metrics, tables, figures, model card
-└── docs/                  interview guide and study plan
+└── reports/               metrics, tables, figures, model card
 ```
 
-Further reading in this repo:
-
-- [`reports/MODEL_CARD.md`](reports/MODEL_CARD.md): a one-page summary in the format model risk teams use
-- [`docs/INTERVIEW_GUIDE.md`](docs/INTERVIEW_GUIDE.md): the questions this project invites, with answers
-- [`docs/STUDY_PLAN.md`](docs/STUDY_PLAN.md): a path through the code, with exercises
+A one-page summary in the format model risk teams use is in [`reports/MODEL_CARD.md`](reports/MODEL_CARD.md).
 
 ## What I would do next
 
