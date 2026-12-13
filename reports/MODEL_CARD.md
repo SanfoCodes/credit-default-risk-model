@@ -33,7 +33,7 @@ Flag customers with a predicted PD of 0.17 or higher. Chosen on the validation s
 | Check | Result |
 |---|---|
 | Overfitting | Train AUC 0.804 against test 0.778 |
-| Calibration | Predicted and actual default rates agree within each risk grade |
+| Calibration | Predicted and actual default rates are within about four percentage points in every risk grade |
 | Stability | PSI of the score between train and test is 0.002 (stable is under 0.10) |
 | Fairness by sex | Flag rate, catch rate and false-alarm rate within one percentage point |
 | Fairness by age | Uneven: good customers aged 21 to 29 are flagged more often (38.6%) than those aged 30 to 39 (31.4%); risk is understated for customers aged 50 and over |

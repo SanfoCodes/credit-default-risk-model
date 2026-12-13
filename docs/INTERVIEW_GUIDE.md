@@ -12,7 +12,7 @@ Questions this project invites, with short answers grounded in what the code doe
 To act before a loss happens, to make credit decisions, and to estimate expected losses for provisions. Expected loss is PD times exposure times loss given default, so the PD has to be an accurate probability, not only a ranking.
 
 **Why not flag everyone above 50%?**
-Because the two mistakes cost different amounts. A missed default costs far more than an unnecessary call. With a 5 to 1 cost assumption the best cut-off was 0.17. At 0.5 the model would miss most defaulters.
+Because the two mistakes cost different amounts. A missed default costs far more than an unnecessary call. With a 5 to 1 cost assumption the best cut-off was 0.17. At 0.5 the model catches only 40% of defaulters, against 72% at 0.17.
 
 **How would this be used day to day?**
 The score runs monthly. Customers above the cut-off go to an early-action queue, ordered by risk. Collections capacity decides how far down the list the team can go, which is why the decile table matters: the top two deciles hold 52% of defaults.
